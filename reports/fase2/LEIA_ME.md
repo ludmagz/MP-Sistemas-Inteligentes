@@ -73,9 +73,7 @@ independentes. As duas colunas de períodos separados ajudam a examinar essa sob
 - A presença de datas de desfecho futuras em relação ao dia de execução pertence ao cenário didático;
   não demonstra observação real já concluída nessa data.
 - A consistência de 100% reportada na fase 1 verificava janelas agregadas, não os eventos de origem.
-- Sem StandardScaler, One-Hot, balanceamento, seleção supervisionada ou treinamento de preditores.
-- Os próximos projetos devem usar o mesmo isolamento e reajustar preenchimentos dentro de cada
-  divisão de validação cruzada a partir dos dados anteriores à imputação, não dos CSVs já imputados.
+
 
 ## Reprodução
 
