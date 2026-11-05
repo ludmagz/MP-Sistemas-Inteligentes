@@ -1,0 +1,5 @@
+﻿atributo,churn,n,mediana,q25,q75
+tempo_cliente_meses,0,2253,24.0,15.0,37.0
+tempo_cliente_meses,1,1240,17.0,10.0,26.0
+mensalidade_rs,0,2196,80.895,65.0975,96.815
+mensalidade_rs,1,1206,91.19,73.5425,100.945

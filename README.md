@@ -756,7 +756,6 @@ Nenhum deles é aplicado neste miniprojeto; ficam como contexto para os seguinte
 
 Não são usados no Miniprojeto 1, mas explicam por que a base precisa ser preparada com cuidado:
 
-- **Matriz de confusão:** VP, VN, FP e FN. Em churn, o falso negativo (perder o cliente sem agir) custa mais que o falso positivo (oferta desnecessária).
 - **Acurácia, precisão, recall, F1:** a acurácia engana em bases desbalanceadas; precisão mede a eficiência do orçamento de retenção; recall mede a cobertura dos cancelamentos reais.
 - **AUROC:** capacidade do modelo de ordenar o risco, independente do limiar de decisão.
 - **KS2:** distância máxima entre as distribuições acumuladas dos scores de churn e não-churn.

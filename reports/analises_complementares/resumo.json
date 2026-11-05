@@ -1,0 +1,55 @@
+{
+  "n_treino": 3493,
+  "chi2_pagamento_churn": 1.3577533945308244,
+  "graus_liberdade": 2,
+  "p_valor": 0.5071863963651642,
+  "cramers_v": 0.01971565254321883,
+  "menor_frequencia_esperada": 323.0460921843687,
+  "diferenca_maxima_taxas_pp": 2.2448333559444644,
+  "taxas": {
+    "Boleto": 0.35964912280701755,
+    "Cartão": 0.34238683127572017,
+    "Pix": 0.3648351648351648
+  },
+  "taxas_somente_observados": {
+    "Boleto": 0.35719557195571955,
+    "Cartão": 0.34238683127572017,
+    "Pix": 0.3648351648351648
+  },
+  "violinos": [
+    {
+      "atributo": "tempo_cliente_meses",
+      "churn": 0,
+      "n": 2253,
+      "mediana": 24.0,
+      "q25": 15.0,
+      "q75": 37.0
+    },
+    {
+      "atributo": "tempo_cliente_meses",
+      "churn": 1,
+      "n": 1240,
+      "mediana": 17.0,
+      "q25": 10.0,
+      "q75": 26.0
+    },
+    {
+      "atributo": "mensalidade_rs",
+      "churn": 0,
+      "n": 2196,
+      "mediana": 80.895,
+      "q25": 65.0975,
+      "q75": 96.815
+    },
+    {
+      "atributo": "mensalidade_rs",
+      "churn": 1,
+      "n": 1206,
+      "mediana": 91.19,
+      "q25": 73.5425,
+      "q75": 100.945
+    }
+  ],
+  "fonte_sha256": "b9d941b30d51bef0716648d23064f26d64a59fdc8c641dd5bb9b760300e44a5b",
+  "interpretacao": "Associação marginal fraca entre pagamento e churn nesta amostra; não prova irrelevância preditiva ou efeito causal."
+}
