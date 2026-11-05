@@ -1,0 +1,11 @@
+﻿id_cliente,data_aquisicao_cliente,data_ocorrencia_churn,motivo
+C0203,21/08/2024,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C0495,21/08/2025,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C1357,21/12/2024,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C1573,21/10/2021,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C2027,21/12/2024,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C2723,21/09/2024,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C3000,21/03/2026,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C3523,21/06/2026,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C3645,21/05/2026,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte
+C4915,21/10/2025,15/01/2020,cancelamento_anterior_a_aquisicao_e_ao_corte

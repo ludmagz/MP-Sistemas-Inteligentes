@@ -1,0 +1,11 @@
+﻿grupo,n,churns,taxa,atributo
+Anual,831,199,0.2394705174,tipo_contrato
+Bienal,702,107,0.1524216524,tipo_contrato
+Mensal,1960,934,0.4765306122,tipo_contrato
+Boleto,1368,492,0.3596491228,forma_pagamento
+Cartão,1215,416,0.3423868313,forma_pagamento
+Pix,910,332,0.3648351648,forma_pagamento
+0,1520,397,0.2611842105,fibra_optica
+1,1973,843,0.4272681196,fibra_optica
+0,2114,867,0.4101229896,debito_automatico
+1,1379,373,0.2704858593,debito_automatico

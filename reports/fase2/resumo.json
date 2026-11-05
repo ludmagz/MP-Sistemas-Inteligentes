@@ -1,0 +1,67 @@
+{
+  "data_base": "2026-09-21",
+  "fim_janela": "2026-11-20",
+  "treino": {
+    "n": 3493,
+    "churn": 1240
+  },
+  "teste": {
+    "n": 1497,
+    "churn": 532
+  },
+  "eventos_brutos_apos_deduplicar_linhas": 8597,
+  "repeticoes_antes_validacao_temporal": 109,
+  "eventos_por_motivo": {
+    "anterior_a_aquisicao": 52,
+    "repeticao_cliente_dia": 109,
+    "valido_unico": 8436
+  },
+  "eventos_usados_por_particao": {
+    "teste": 2529,
+    "treino": 5877
+  },
+  "eventos_descartados_treino": {
+    "anterior_a_aquisicao": 24,
+    "repeticao_cliente_dia": 81
+  },
+  "parametros_treino": {
+    "mensalidade_rs": 85.65,
+    "atrasos_6m": 1,
+    "tipo_contrato": "Mensal",
+    "forma_pagamento": "Boleto"
+  },
+  "preenchimentos_treino": {
+    "mensalidade_rs": 91,
+    "atrasos_6m": 36,
+    "tipo_contrato": 16,
+    "forma_pagamento": 13
+  },
+  "meses_corrigidos": 1696,
+  "analise_treino": {
+    "prevalencia_churn": 0.3549957056971085,
+    "taxa_churn_por_contrato": {
+      "Anual": 0.2394705174488568,
+      "Bienal": 0.15242165242165243,
+      "Mensal": 0.47653061224489796
+    },
+    "correlacao_com_churn": {
+      "tempo_cliente_meses": -0.24668685985060163,
+      "mensalidade_rs": 0.16519761230167293,
+      "atrasos_6m": 0.22634316010099145,
+      "chamados_suporte": 0.23630524996705868
+    },
+    "clientes_com_total_diferente_de_90d": 0
+  },
+  "validacoes": {
+    "ids_ordem_alvo_preservados": true,
+    "sem_sobreposicao": true,
+    "sem_ausencias_invalidos_infinitos": true,
+    "estatisticas_apenas_treino": true
+  },
+  "hipoteses": [
+    "Acompanhamento completo até 20/11/2026 na base sintética.",
+    "Ausência de chamados significa nenhum evento registrado.",
+    "Um chamado por cliente por dia; repetições são duplicatas.",
+    "Filtro de maturação desligado; não há validação temporal com uma única fotografia."
+  ]
+}

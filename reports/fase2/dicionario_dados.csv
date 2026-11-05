@@ -1,0 +1,20 @@
+﻿coluna,tipo,descricao
+id_cliente,str,Chave preservada da fase 1; não é atributo para previsão.
+tempo_cliente_meses,int64,Meses completos de calendário entre aquisição e 21/09/2026.
+mensalidade_rs,float64,"Mensalidade em reais; domínio [10,500]; mediana do treino quando preenchida."
+chamados_suporte,int64,Dias com chamado entre 0 e 89 dias antes do corte (acumulado).
+chamados_30d,int64,Dias com chamado entre 0 e 29 dias antes do corte.
+chamados_60d,int64,Dias com chamado entre 0 e 59 dias antes do corte (acumulado).
+chamados_totais,int64,"Dias com chamado no histórico disponível, da aquisição até o corte; não é histórico vitalício comprovado."
+atrasos_6m,int64,"Número inteiro de faturas atrasadas em 6 meses, [0,6]; moda do treino."
+tipo_contrato,str,"Mensal, Anual ou Bienal; moda do treino para ausência/desconhecida."
+forma_pagamento,str,"Boleto, Cartão ou Pix; moda do treino para ausência/desconhecida."
+fibra_optica,int64,"Indicador original de fibra, 0 ou 1."
+debito_automatico,int64,"Indicador original de débito automático, 0 ou 1."
+churn,int64,"1 se cancelamento entre 21/09/2026 e 20/11/2026, inclusive; 0 caso contrário."
+chamados_30_59d,int64,chamados_60d menos chamados_30d: período de 30 a 59 dias antes do corte.
+chamados_60_89d,int64,chamados_suporte menos chamados_60d: período de 60 a 89 dias antes do corte.
+mensalidade_rs_preenchido,int64,1 se mensalidade_rs era ausente ou inválido e foi preenchido; 0 se observado válido.
+atrasos_6m_preenchido,int64,1 se atrasos_6m era ausente ou inválido e foi preenchido; 0 se observado válido.
+tipo_contrato_preenchido,int64,1 se tipo_contrato era ausente ou inválido e foi preenchido; 0 se observado válido.
+forma_pagamento_preenchido,int64,1 se forma_pagamento era ausente ou inválido e foi preenchido; 0 se observado válido.

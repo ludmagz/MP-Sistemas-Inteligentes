@@ -1,0 +1,7 @@
+﻿atributo,grupo,n,media,mediana,desvio,min,max
+mensalidade_rs,observados_validos,3402,83.3404027,85.65,18.42601896,49.9,136.42
+mensalidade_rs,imputados,91,85.65,85.65,2.857917163e-14,85.65,85.65
+mensalidade_rs,base_final,3493,83.40057257,85.65,18.18806931,49.9,136.42
+atrasos_6m,observados_validos,3457,1.051778999,1,0.9525385733,0,5
+atrasos_6m,imputados,36,1,1,0,1,1
+atrasos_6m,base_final,3493,1.051245348,1,0.9476302938,0,5

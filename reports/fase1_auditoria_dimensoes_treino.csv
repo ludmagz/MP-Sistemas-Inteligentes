@@ -1,0 +1,5 @@
+dimensao,conformidade_pct,registros_com_falha
+Completude,95.91,143
+Validade,96.42,125
+Consistência,100.0,0
+Unicidade (id_cliente),100.0,0

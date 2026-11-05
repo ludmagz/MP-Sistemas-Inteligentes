@@ -1,0 +1,166 @@
+{
+  "n_treino": 3493,
+  "inventario": [
+    {
+      "atributo": "tempo_cliente_meses",
+      "tipo": "numérica",
+      "regra": "[0, 120]",
+      "n_ausentes": 0,
+      "n_fora_da_faixa": 0,
+      "exemplos_invalidos": []
+    },
+    {
+      "atributo": "mensalidade_rs",
+      "tipo": "numérica",
+      "regra": "[10.0, 500.0]",
+      "n_ausentes": 85,
+      "n_fora_da_faixa": 6,
+      "exemplos_invalidos": [
+        -85.0,
+        9999.0
+      ]
+    },
+    {
+      "atributo": "chamados_suporte",
+      "tipo": "numérica",
+      "regra": "[0, 50]",
+      "n_ausentes": 0,
+      "n_fora_da_faixa": 0,
+      "exemplos_invalidos": []
+    },
+    {
+      "atributo": "atrasos_6m",
+      "tipo": "numérica",
+      "regra": "[0, 6]",
+      "n_ausentes": 30,
+      "n_fora_da_faixa": 6,
+      "exemplos_invalidos": [
+        99.0
+      ]
+    },
+    {
+      "atributo": "tipo_contrato",
+      "tipo": "categórica",
+      "regra": [
+        "Anual",
+        "Bienal",
+        "Mensal"
+      ],
+      "n_ausentes": 16,
+      "n_nao_canonicos": 57,
+      "n_recuperaveis_por_de_para": 57,
+      "n_irrecuperaveis": 0,
+      "valores_nao_canonicos": {
+        "mensal": 26,
+        "anual": 19,
+        "bienal ": 12
+      }
+    },
+    {
+      "atributo": "forma_pagamento",
+      "tipo": "categórica",
+      "regra": [
+        "Boleto",
+        "Cartão",
+        "Pix"
+      ],
+      "n_ausentes": 13,
+      "n_nao_canonicos": 57,
+      "n_recuperaveis_por_de_para": 57,
+      "n_irrecuperaveis": 0,
+      "valores_nao_canonicos": {
+        "cartao": 29,
+        "boleto": 17,
+        "PIX": 11
+      }
+    },
+    {
+      "atributo": "fibra_optica",
+      "tipo": "binária",
+      "regra": "{0, 1}",
+      "n_ausentes": 0,
+      "n_fora_do_dominio": 0
+    },
+    {
+      "atributo": "debito_automatico",
+      "tipo": "binária",
+      "regra": "{0, 1}",
+      "n_ausentes": 0,
+      "n_fora_do_dominio": 0
+    },
+    {
+      "atributo": "churn",
+      "tipo": "binária",
+      "regra": "{0, 1}",
+      "n_ausentes": 0,
+      "n_fora_do_dominio": 0
+    }
+  ],
+  "dimensoes": [
+    {
+      "dimensao": "Completude",
+      "conformidade_pct": 95.91,
+      "registros_com_falha": 143
+    },
+    {
+      "dimensao": "Validade",
+      "conformidade_pct": 96.42,
+      "registros_com_falha": 125
+    },
+    {
+      "dimensao": "Consistência",
+      "conformidade_pct": 100.0,
+      "registros_com_falha": 0
+    },
+    {
+      "dimensao": "Unicidade (id_cliente)",
+      "conformidade_pct": 100.0,
+      "registros_com_falha": 0
+    }
+  ],
+  "consistencia_temporal_eventos_toda_a_base": {
+    "chamados_antes_da_aquisicao": 52,
+    "chamados_apos_churn": 31,
+    "churn_anterior_a_data_base_excluidos": 10
+  },
+  "mecanismo_ausencia_mensalidade": {
+    "taxa_ausencia_mensalidade_pct": 2.43,
+    "churn_pct_quando_ausente": 38.82,
+    "churn_pct_quando_presente": 35.42,
+    "p_valor_qui_quadrado_ausencia_x_churn": 0.5936,
+    "ausencia_por_tipo_contrato_pct": {
+      "(ausente)": 6.25,
+      "anual": 1.93,
+      "bienal": 1.99,
+      "mensal": 2.78
+    },
+    "obs": "Pista, não conclusão: p-valor baixo (< 0,05) indicaria que a ausência se associa ao churn (MAR/MNAR -> considerar indicador de ausência); p-valor alto é compatível com MCAR."
+  },
+  "contrato": [
+    {
+      "regra": "Validação de Esquema",
+      "severidade": "Crítica",
+      "resultado": "OK"
+    },
+    {
+      "regra": "Validação do Alvo",
+      "severidade": "Crítica",
+      "resultado": "OK"
+    },
+    {
+      "regra": "Taxa de Ausência (mensalidade > 20%)",
+      "severidade": "Alta",
+      "resultado": "OK"
+    },
+    {
+      "regra": "Domínio Categórico (valores não canônicos)",
+      "severidade": "Média",
+      "resultado": "ALERTA: aplicar de-para (114 registros)"
+    },
+    {
+      "regra": "Duplicatas de Chave",
+      "severidade": "Alta",
+      "resultado": "OK"
+    }
+  ]
+}

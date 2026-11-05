@@ -1,0 +1,41 @@
+{
+  "fontes_sha256": {
+    "data\\raw\\base_churn_5000_VF2_aluno.xlsx": "c5a56768d8a361b49449b7dcc91bc5ac983a99c3002f318a5507ac11661f1ae6",
+    "data\\interim\\visao_treino.csv": "86f78228a465514b377dddf68232056bc4a5feef7198c03ff45fdc7555f2c501",
+    "data\\interim\\visao_teste.csv": "4ba467f9c8bbfd66fbcb4ac02214874b3af28ae88c7f81895cbdf8a0d2ec32e5"
+  },
+  "saidas_sha256": {
+    "data\\processed\\base_tratada_teste.csv": "ca505b901a9edab1ab66546554b7e405975d338a31c96582b3dbe9fbf963ffa0",
+    "data\\processed\\base_tratada_treino.csv": "0fb3ebf75076216db3ded0b9d557a931e9918ce3d010d0ee4ddf21d21acc9cca",
+    "reports\\fase2\\alteracoes_valores.csv": "da4756c11342a5fe023df07a72f9a8cc35f5b918974e040fbe1c9433227f4a5b",
+    "reports\\fase2\\auditoria_eventos.csv": "dc56a5aa9221b0a59f9b1a43af98f1db2e9da813c8be0db23f159d7ae62447c5",
+    "reports\\fase2\\chamados_por_mes_treino.csv": "48f6ae287a88a3a61417f98fcbacd26fffd5bbcbd334b2737dd9de3f1725b16b",
+    "reports\\fase2\\chamados_por_periodo_treino.csv": "04ac6b9762b7b03aebd3a0310735d8095187d9f591672b6b30f904b9f0f5fbfe",
+    "reports\\fase2\\churn_por_categoria_treino.csv": "294a6048af891745564b021e7a19dd64f7793fbcb89f9678b32ab9d208e644f4",
+    "reports\\fase2\\comparacao_observados_imputados_treino.csv": "6df17fecbc1238afdf342075937aeb74efa35390ac5aee1c55a383c041b17936",
+    "reports\\fase2\\correcoes_variaveis_derivadas.csv": "25da32f128c0f0d432d0af44f4cf5b8a435a66389d20ba021ada0378a4083dc1",
+    "reports\\fase2\\correlacoes_pearson_treino.csv": "af4b42d7757e8dea5c0a6d7acbbdc9e3c2128d5781d5667921b29854f6937cb0",
+    "reports\\fase2\\dicionario_dados.csv": "b9269fb569a8b9cea1eef06bf87e5c62bb48ef7d711a7f34bcd4ad1fcd75e311",
+    "reports\\fase2\\estatistica_descritiva_treino.csv": "4e44ca079089056d3a87ce74eb34d77bdee819e966cd91bc8c3f074d50a03c03",
+    "reports\\fase2\\exclusoes_preservadas.csv": "6496effbc6a25354da1c2a123fb5e12799f30da4bf7b50cd05283afa717877ac",
+    "reports\\fase2\\figuras\\01_churn_por_perfil.png": "e2ad9fab9d6d86ccc71e8cb5854489f583bcd32e9a0638e78f793d2dd17b5508",
+    "reports\\fase2\\figuras\\02_distribuicoes.png": "d5581dcf81c5f5b1d90568ddf3683588d2f0dc88d55c5644b7f46c68e2dd9805",
+    "reports\\fase2\\figuras\\03_correlacoes.png": "9e8e8acf431b8ce3582ed94b9b83b94bf751a740f05c09b51ac04f0c569d3138",
+    "reports\\fase2\\figuras\\04_numericas_por_churn.png": "e6bcf235171fcf8bc74126463086bff43ed808cfc7c1f3a7985e1127eac6466d",
+    "reports\\fase2\\figuras\\05_chamados_no_tempo.png": "0d265d7319fe532df8f54668967b795e125f82237a367ba1fa6c1c0384bd8482",
+    "reports\\fase2\\figuras\\06_qualidade.png": "9191cfa450ee4829aea2315b705a2e1ed27fdf66038d0645b38fd0feaa6287ba",
+    "reports\\fase2\\LEIA_ME.md": "f40f27022571cac1a09284fb35309aabaa12334890ad7245b0cbbabae8ee675d",
+    "reports\\fase2\\numericas_por_churn_treino.csv": "0e90a0d1ec85b4ac5fc2fce08c137569c95246c591d2ef74b2a24fcd61865333",
+    "reports\\fase2\\parametros_preparacao.json": "1fb5ff12d5a01eb5d0708c372e6f4d885891c869d632d949097215932aef52dd",
+    "reports\\fase2\\qualidade_antes_depois_treino.csv": "6f78b0e2fdf4ec10f43c2bd6894399a21b90eecd82cf2417a1031296446cf113",
+    "reports\\fase2\\resumo.json": "bd0eb5ddfc548dbca1b6461149911e6d114473d9bd4a4ffd9f2d1a89ff8ad006",
+    "reports/fase2/LEIA_ME.md": "073e8e4d7e4992b737da454d78e274312455ef4a29f163c60500e1c970302cdb"
+  },
+  "python": "3.12.14",
+  "dependencias": {
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.11.2"
+  }
+}

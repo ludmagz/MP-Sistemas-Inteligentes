@@ -1,0 +1,62 @@
+{
+  "versao": 1,
+  "aprendido_em": "treino",
+  "n_treino": 3493,
+  "valores": {
+    "mensalidade_rs": 85.65,
+    "atrasos_6m": 1,
+    "tipo_contrato": "Mensal",
+    "forma_pagamento": "Boleto"
+  },
+  "regras_temporais": {
+    "data_base": "2026-09-21",
+    "fim_janela_churn": "2026-11-20",
+    "horizonte_dias": 60,
+    "chamados": "aquisição <= evento <= corte; um evento por cliente/dia",
+    "janelas_dias_atras": {
+      "30d": [
+        0,
+        29
+      ],
+      "60d": [
+        0,
+        59
+      ],
+      "90d": [
+        0,
+        89
+      ]
+    },
+    "tempo_cliente": "meses completos de calendário",
+    "min_tempo_dias": 0
+  },
+  "estrategias": {
+    "mensalidade_rs": "mediana",
+    "atrasos_6m": "moda",
+    "tipo_contrato": "moda",
+    "forma_pagamento": "moda"
+  },
+  "desempate_moda": "menor valor numérico ou primeira categoria em ordem alfabética",
+  "faixas": {
+    "mensalidade_rs": [
+      10.0,
+      500.0
+    ],
+    "atrasos_6m": [
+      0,
+      6
+    ]
+  },
+  "dominios": {
+    "tipo_contrato": [
+      "Anual",
+      "Bienal",
+      "Mensal"
+    ],
+    "forma_pagamento": [
+      "Boleto",
+      "Cartão",
+      "Pix"
+    ]
+  }
+}

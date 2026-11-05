@@ -1,0 +1,9 @@
+﻿etapa,atributo,n_clientes,ausentes_originais,invalidos,categorias_nao_canonicas,sem_valor_valido
+antes,mensalidade_rs,3493,85,6,0,91
+antes,atrasos_6m,3493,30,6,0,36
+antes,tipo_contrato,3493,16,0,57,16
+antes,forma_pagamento,3493,13,0,57,13
+depois,mensalidade_rs,3493,0,0,0,0
+depois,atrasos_6m,3493,0,0,0,0
+depois,tipo_contrato,3493,0,0,0,0
+depois,forma_pagamento,3493,0,0,0,0

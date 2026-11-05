@@ -1,0 +1,6 @@
+regra,severidade,resultado
+Validação de Esquema,Crítica,OK
+Validação do Alvo,Crítica,OK
+Taxa de Ausência (mensalidade > 20%),Alta,OK
+Domínio Categórico (valores não canônicos),Média,ALERTA: aplicar de-para (114 registros)
+Duplicatas de Chave,Alta,OK

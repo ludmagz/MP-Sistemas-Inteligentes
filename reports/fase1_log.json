@@ -1,0 +1,30 @@
+{
+  "data_base": "2026-09-21",
+  "horizonte_dias": 60,
+  "fim_janela": "2026-11-20",
+  "min_tempo_dias": 0,
+  "linhas_brutas": 5020,
+  "duplicatas_exatas_removidas": 20,
+  "clientes_unicos": 5000,
+  "aquisicao_formato_fora_do_padrao": 15,
+  "eventos_chamado": 8597,
+  "chamados_apos_data_base_descartados": 0,
+  "chamados_antes_da_aquisicao": 52,
+  "chamados_apos_churn": 31,
+  "excluidos_por_motivo": {
+    "churn_anterior_a_data_base": 10
+  },
+  "clientes_na_visao": 4990,
+  "clientes_com_menos_de_60d_na_visao": 14,
+  "churn_apos_fim_da_janela_rotulado_0": 0,
+  "treino": {
+    "n": 3493,
+    "churn": 1240,
+    "prevalencia": 0.355
+  },
+  "teste": {
+    "n": 1497,
+    "churn": 532,
+    "prevalencia": 0.3554
+  }
+}
