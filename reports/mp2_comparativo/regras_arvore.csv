@@ -1,0 +1,8 @@
+regra,clientes,churn observado,escore da folha
+SE contrato em {Mensal} E tempo_cliente_meses ≤ 28.5 E fibra_optica > 0.5 ENTÃO sinalizar churn,707,0.6619519094766619,0.7805982392186988
+"SE contrato em {Anual, Bienal} E tempo_cliente_meses > 22.5 ENTÃO não sinalizar",698,0.10458452722063037,0.17506591489447967
+SE contrato em {Mensal} E tempo_cliente_meses ≤ 28.5 E fibra_optica ≤ 0.5 ENTÃO sinalizar churn,574,0.44947735191637633,0.5973339197668551
+"SE contrato em {Anual, Bienal} E tempo_cliente_meses ≤ 22.5 E fibra_optica > 0.5 ENTÃO sinalizar churn",462,0.3787878787878788,0.5255913777819253
+SE contrato em {Mensal} E tempo_cliente_meses > 28.5 E chamados_suporte ≤ 1.5 ENTÃO sinalizar churn,404,0.2103960396039604,0.32620748980096004
+"SE contrato em {Anual, Bienal} E tempo_cliente_meses ≤ 22.5 E fibra_optica ≤ 0.5 ENTÃO sinalizar churn",373,0.1554959785522788,0.2506819829878343
+SE contrato em {Mensal} E tempo_cliente_meses > 28.5 E chamados_suporte > 1.5 ENTÃO sinalizar churn,275,0.44727272727272727,0.5951881339951323
